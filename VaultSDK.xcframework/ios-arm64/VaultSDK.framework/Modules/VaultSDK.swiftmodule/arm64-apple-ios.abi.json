@@ -856,7 +856,7 @@
               {
                 "kind": "Function",
                 "name": "make",
-                "printedName": "make(persistance:)",
+                "printedName": "make(persistance:now:)",
                 "children": [
                   {
                     "kind": "TypeNominal",
@@ -869,11 +869,30 @@
                     "name": "Persistence",
                     "printedName": "any VaultSDK.Persistence",
                     "usr": "s:8VaultSDK11PersistenceP"
+                  },
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "() -> Foundation.Date",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Date",
+                        "printedName": "Foundation.Date",
+                        "usr": "s:10Foundation4DateV"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      }
+                    ],
+                    "hasDefaultArg": true
                   }
                 ],
                 "declKind": "Func",
-                "usr": "s:8VaultSDK14AuthRepositoryV12DataProviderV4make11persistanceAeA11Persistence_p_tFZ",
-                "mangledName": "$s8VaultSDK14AuthRepositoryV12DataProviderV4make11persistanceAeA11Persistence_p_tFZ",
+                "usr": "s:8VaultSDK14AuthRepositoryV12DataProviderV4make11persistance3nowAeA11Persistence_p_10Foundation4DateVyYbctFZ",
+                "mangledName": "$s8VaultSDK14AuthRepositoryV12DataProviderV4make11persistance3nowAeA11Persistence_p_10Foundation4DateVyYbctFZ",
                 "moduleName": "VaultSDK",
                 "static": true,
                 "funcSelfKind": "NonMutating"
@@ -1063,6 +1082,41 @@
                 "mangledName": "$s8VaultSDK14AuthRepositoryV12DataProviderV6decode8jwtTokenSDySSypGSS_tFZ",
                 "moduleName": "VaultSDK",
                 "static": true,
+                "isFromExtension": true,
+                "funcSelfKind": "NonMutating"
+              },
+              {
+                "kind": "Function",
+                "name": "isExpired",
+                "printedName": "isExpired(jwtToken:now:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Date",
+                    "printedName": "Foundation.Date",
+                    "usr": "s:10Foundation4DateV"
+                  }
+                ],
+                "declKind": "Func",
+                "usr": "s:8VaultSDK14AuthRepositoryV12DataProviderV9isExpired8jwtToken3nowSbSS_10Foundation4DateVtFZ",
+                "mangledName": "$s8VaultSDK14AuthRepositoryV12DataProviderV9isExpired8jwtToken3nowSbSS_10Foundation4DateVtFZ",
+                "moduleName": "VaultSDK",
+                "static": true,
+                "declAttributes": [
+                  "RawDocComment"
+                ],
                 "isFromExtension": true,
                 "funcSelfKind": "NonMutating"
               },
@@ -34205,8 +34259,9 @@
             "children": [
               {
                 "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
               },
               {
                 "kind": "TypeNominal",
@@ -34216,12 +34271,16 @@
               }
             ],
             "declKind": "Func",
-            "usr": "s:8VaultSDK11PersistenceP7persist11accessTokenySS_tF",
-            "mangledName": "$s8VaultSDK11PersistenceP7persist11accessTokenySS_tF",
+            "usr": "s:8VaultSDK11PersistenceP7persist11accessTokenSbSS_tF",
+            "mangledName": "$s8VaultSDK11PersistenceP7persist11accessTokenSbSS_tF",
             "moduleName": "VaultSDK",
             "genericSig": "<τ_0_0 where τ_0_0 : VaultSDK.Persistence>",
             "sugared_genericSig": "<Self where Self : VaultSDK.Persistence>",
             "protocolReq": true,
+            "declAttributes": [
+              "DiscardableResult",
+              "RawDocComment"
+            ],
             "reqNewWitnessTableEntry": true,
             "funcSelfKind": "NonMutating"
           },
@@ -34473,8 +34532,9 @@
             "children": [
               {
                 "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
               },
               {
                 "kind": "TypeNominal",
@@ -34484,9 +34544,12 @@
               }
             ],
             "declKind": "Func",
-            "usr": "s:8VaultSDK16PersistenceStoreV7persist11accessTokenySS_tF",
-            "mangledName": "$s8VaultSDK16PersistenceStoreV7persist11accessTokenySS_tF",
+            "usr": "s:8VaultSDK16PersistenceStoreV7persist11accessTokenSbSS_tF",
+            "mangledName": "$s8VaultSDK16PersistenceStoreV7persist11accessTokenSbSS_tF",
             "moduleName": "VaultSDK",
+            "declAttributes": [
+              "DiscardableResult"
+            ],
             "funcSelfKind": "NonMutating"
           },
           {
@@ -85684,9 +85747,16 @@
     {
       "filePath": "\/Users\/vagrant\/git\/VaultSDK\/Data\/AuthRepository\/AuthRepository+DataProvider.swift",
       "kind": "StringLiteral",
-      "offset": 1633,
+      "offset": 2441,
       "length": 6,
       "value": "\"eaid\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/VaultSDK\/Data\/AuthRepository\/AuthRepository+DataProvider.swift",
+      "kind": "StringLiteral",
+      "offset": 2476,
+      "length": 7,
+      "value": "\"eaids\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/VaultSDK\/Domain\/Models\/Transactions\/VaultTransactionsRequest.swift",
