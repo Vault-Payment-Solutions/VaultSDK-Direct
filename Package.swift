@@ -25,8 +25,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "VaultSDK",
-            url: "https://api.github.com/repos/Vault-Payment-Solutions/VaultSDK-Direct/releases/assets/848173126.zip",
-            checksum: "8ea5c7409a70a4d2cfbad3a52c68ff22f5a2d5c39b2f4670d42a07aa2f6b9947"
+            url: "https://api.github.com/repos/Vault-Payment-Solutions/VaultSDK-Direct/releases/assets/892930245.zip",
+            checksum: "c13a77bacb3c7b39e5d4348801ec42b8b599dc6e62c06c524913a7e4ced02ca0"
         )
     ]
 )
