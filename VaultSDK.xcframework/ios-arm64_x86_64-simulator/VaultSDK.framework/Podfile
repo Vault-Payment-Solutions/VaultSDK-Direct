@@ -11,7 +11,7 @@ project 'VaultSDK'
 project 'vaultsdk-sample/VaultSDKSample'
 
 def eml_pods
-  pod 'EMLSDK', '~> 3.8.7'
+  pod 'EMLSDK', '~> 3.8.10'
 end
 
 def shared_pods
